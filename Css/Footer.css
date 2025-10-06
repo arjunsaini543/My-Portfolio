@@ -1,3 +1,7 @@
+body {
+  overflow-x: hidden;
+  /* max-width: 1350px; */
+}
 .footer {
   border-top: 2px solid #1788ae;
   padding: 20px 40px;

@@ -1,3 +1,7 @@
+body {
+  overflow-x: hidden;
+  /* max-width: 1350px; */
+}
 .banner-image {
   background-size: cover;
   background-position: center;

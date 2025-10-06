@@ -24,8 +24,10 @@ const Hero = () => {
               </div>
               <div className="hero-image">
                 <img
+                  className="hero-main-image"
+                  style={{ width: "500px" }}
                   data-aos="fade-left"
-                  src="./hero/about-removebg-edits.PNG"
+                  src="./Logo/name-logo.svg"
                   alt="Hero Logo"
                 />
               </div>

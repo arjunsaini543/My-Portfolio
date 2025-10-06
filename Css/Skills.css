@@ -1,3 +1,7 @@
+body {
+  overflow-x: hidden;
+  /* max-width: 1350px; */
+}
 .about-text-container {
   display: flex;
   justify-content: center;

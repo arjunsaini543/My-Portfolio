@@ -5,6 +5,10 @@
   max-width: 1350px;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
+body {
+  overflow-x: hidden;
+  max-width: 1350px;
+}
 body.light {
   background-color: #f5f7fa;
   color: black;
@@ -13,11 +17,6 @@ body.light {
 body.dark {
   color: white;
   background-color: #12121283;
-}
-
-body {
-  overflow-x: hidden;
-  max-width: 1350px;
 }
 
 .canvas {

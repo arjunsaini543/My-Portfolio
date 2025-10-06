@@ -1,3 +1,7 @@
+body {
+  overflow-x: hidden;
+  /* max-width: 1350px; */
+}
 .swiper {
   width: 100%;
   padding-top: 50px;

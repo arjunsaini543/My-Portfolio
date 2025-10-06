@@ -1,3 +1,8 @@
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden !important;
+}
 .latest-work-container {
   max-width: 1300px;
   margin: auto;

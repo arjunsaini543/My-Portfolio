@@ -135,7 +135,7 @@
     border-radius: 12px;
   }
   .modal-overlay {
-    width: 82%;
+    width: 100%;
   }
   .top-div {
     flex-wrap: wrap;
